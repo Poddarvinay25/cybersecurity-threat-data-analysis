@@ -75,5 +75,9 @@ GitHub: [Poddarvinay25](https://github.com/Poddarvinay25)
 LinkedIn: [Poddar Vinay](https://www.linkedin.com/in/poddar-vinay-483a44360/)
 
 ---
+## 📸 Project Screenshots
 
+### Cybersecurity Threat Analysis Dashboard
+
+![Cybersecurity Threat Analysis](screenshots/Screenshot%202026-03-07%20230234.png)
 ⭐ If you find this project interesting, consider giving it a star!
